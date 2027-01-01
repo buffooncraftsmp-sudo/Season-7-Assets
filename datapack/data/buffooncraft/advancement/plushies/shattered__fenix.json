@@ -1,0 +1,62 @@
+{
+  "parent": "buffooncraft:plushies/more_to_find",
+  "criteria": {
+    "tagged": {
+      "conditions": {
+        "items": [
+          {
+            "items": "plushie_friends:plushie",
+            "predicates": {
+              "minecraft:custom_data": "{buffooncraft_plushie:\"shattered__fenix\"}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "owner": {
+      "conditions": {
+        "items": [
+          {
+            "items": "plushie_friends:plushie",
+            "predicates": {
+              "minecraft:custom_data": "{PlushieOwner:{name:\"Shattered__Fenix\"}}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "owner_1": {
+      "conditions": {
+        "items": [
+          {
+            "items": "plushie_friends:plushie",
+            "predicates": {
+              "minecraft:custom_data": "{PlushieOwner:{name:\"shattered__fenix\"}}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": "Find Fenix's plushie. It always finds its way back",
+    "hidden": true,
+    "icon": {
+      "id": "plushie_friends:plushie",
+      "components": {
+        "minecraft:custom_data": "{PlushieOwner:{name:\"Shattered__Fenix\",id:[I;1430188779,1437092976,-1152225338,-1300184424],properties:[{name:\"textures\",value:\"ewogICJ0aW1lc3RhbXAiIDogMTc5ODg0NjIwNzEzNywKICAicHJvZmlsZUlkIiA6ICI1NTNlZjJlYjU1YTg0YzcwYmI1MjZmYzZiMjgwYzI5OCIsCiAgInByb2ZpbGVOYW1lIiA6ICJTaGF0dGVyZWRfX0Zlbml4IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzMxYTVmMGZmNjIwZDFlNDM3OWM4ZTE0NjUyZDMzZTdhNmIxNzYwZDIyMTJmYTg4ZTM0MTM0ZDg2OGFjNDhkYWIiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==\",signature:\"F87pOrrhGD1fUV0CpDcCP51OaOV6XQwwKmB2yWlgnQ2RpVcv/5+uMINEZJHg7LarYXYEnTcaFGOFHW4J/OrZckcTXSnB3riDavGMgkecaplRD4gW6mpJHpZpZFGkf+bkAU/yn3UWV3A+KRQytffZnaRcJBlW4zAZrmzEPQv/yqREc7d2IhECCNFiojAzPLhx7fj+OEZtG8ooyXeQBAbsgeXvp0/Ggjkcnztmx90oMAL0KFoSCiRPm5e7rx2EsBY+951iNipmQYPsIzZ2TMOf33pkVQTVk0wUahyIhL7gNOMcmpvG+CgdHL8veuFeOtWg43FhKkF35gJuR10R2sdfsSGeRQwKuJFsvlcmBhE/apq+Czte6prsU581x5riieVCxhDYQOUJ9ENb7XQ6vyipJGXBQ6gjdmCl3JL2llKyY/lBCqNq11cfwpNx8i8TAR5D65tFvx74D2zrc2yG6SOi6xLqRv1bbfS6+bxvHlp9xNlbdaIwUvB2LsXPURBJH5dnTirsPkI1AT6VaFND3Shc81lvweNRPu9oPYEug9jjqthWECxRHP+EWWffhCKK8j78+8CF+Oh5Z7bQExYOs6QMgaEmW3beK9JikakoKYRmtBKFZ/XQbiFCrgNFnBEejrKcT9/JdAS5sULV6BtgHnIcPcXCTfWcH9unR3jTuJ9GiDE=\"}]}}"
+      }
+    },
+    "title": "Rise From the Ashes"
+  },
+  "requirements": [
+    [
+      "tagged",
+      "owner",
+      "owner_1"
+    ]
+  ]
+}

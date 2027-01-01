@@ -177,6 +177,20 @@
           "modifier": [
             {
               "type": "plushie_friends:set_plushie",
+              "id": "buffooncraft:shattered__fenix"
+            },
+            {
+              "type": "minecraft:set_custom_data",
+              "tag": "{buffooncraft_plushie:\"shattered__fenix\"}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "plushie_friends:plushie",
+          "modifier": [
+            {
+              "type": "plushie_friends:set_plushie",
               "id": "buffooncraft:shutmountain409"
             },
             {
