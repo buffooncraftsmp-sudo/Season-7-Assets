@@ -34,3 +34,5 @@ execute if score #tt buffoon.boss matches 20.. run scoreboard players set #tt bu
 execute if score #tt buffoon.boss matches 0 as @e[type=marker,tag=buffoon.trophy] at @s run particle minecraft:end_rod ~ ~0.6 ~ 0.25 0.25 0.25 0.01 1
 execute as @e[type=interaction,tag=buffoon.trophy_shut] if data entity @s attack at @s as @n[type=marker,tag=buffoon.trophy_shut,distance=..1] at @s run function buffoon:trophy/shut/pickup
 execute as @e[type=marker,tag=buffoon.trophy_shut] at @s unless block ~ ~ ~ minecraft:light run function buffoon:trophy/shut/pickup
+execute as @e[type=interaction,tag=buffoon.trophy_fenix] if data entity @s attack at @s as @n[type=marker,tag=buffoon.trophy_fenix,distance=..1] at @s run function buffoon:trophy/fenix/pickup
+execute as @e[type=marker,tag=buffoon.trophy_fenix] at @s unless block ~ ~ ~ minecraft:light run function buffoon:trophy/fenix/pickup
